@@ -8,6 +8,20 @@
   - [Try it](#try-it)
 <!-- TOC:END -->
 
+
+# Junk
+
+
+
+|             | Client                                       | Contractor    |
+| ----------- | ------------------------------ | ------------------------------------- |
+| Signature   |                                              |               |
+| Name        | Chris Bedford, dba Doikayt Mobilization Labs | Pranjal Kumar |
+| Title       | Owner                                        | Self          |
+| Date signed |                                              |               |
+
+
+
 # Starter project
 
 > **Seeded by `init` — safe to replace.** These starter files (this README, a
